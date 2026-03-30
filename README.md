@@ -1,2 +1,1 @@
-# smoke-test-v3
-Production smoke test
+Updated README for smoke test
